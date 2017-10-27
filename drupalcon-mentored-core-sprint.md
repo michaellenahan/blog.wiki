@@ -2,9 +2,15 @@
 
 This is a blog post about a subject I'm so passionate about, that it's hard to put down in words the way I feel about it.
 
-In summary: participating at a large-scale mentoring event like this is one of the most valuable learning opportunities a career open-source software can provide. Take advantage of it, first as a mentee and then as a mentor. And do not think that it's not for you, if you are not "technical". You're technical enough to be reading this, then you're more than qualified ...
+In summary: participating at a large-scale mentoring event like this is one of the most valuable learning opportunities a career open-source software can provide. Take advantage of it, first as a participant and then, in future, as a mentor.
 
-## So, what actually happens on Friday at Drupalcon? A guide for those who couldn't make it ...
+If you are a sales person or a project manager - the Friday at Drupalcon is meant exactly for you. Everything we do is centred around creating a friendly, non-intimidating atmosphere where you can get the help you need to make your first contribution to Drupal.
+
+And: you will meet great people and work together with them. Read on ...
+
+## So, what actually happens on Friday at Drupalcon?
+
+
 
 ## A final word in memory of J-P Stacey
 
