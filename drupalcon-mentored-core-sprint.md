@@ -1,6 +1,6 @@
 # Drupalcon mentored core sprint - get that Friday feeling!
 
-This is a blog post about a subject I'm so passionate about, that it's hard to put down in words the way I feel about it.
+This is a blog post on a subject I'm so passionate about, that it's hard to put down in words the way I feel about it. That subject is the Friday Mentored Core Sprint at Drupalcon.
 
 In summary: participating at a large-scale mentoring event like this is one of the most valuable learning opportunities a career open-source software can provide. Take advantage of it, first as a participant and then, in future, as a mentor.
 
