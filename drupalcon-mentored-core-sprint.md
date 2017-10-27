@@ -12,7 +12,16 @@ And: you will simply meet great people and work together with them ...
 
 ## So, what actually happens on Friday at Drupalcon?
 
+I've been lucky enough in the past few years to have been supported by employer [erdfisch](https://erdfisch.de) so that I could go to Drupalcon Europe.
 
+If I didn't have a ticket for Drupalcon, I would travel there anyway, just to take part on the Friday, because it is the highlight of my professional year.
+
+Two quick notes here:
+
+- You do not need a Drupalcon ticket to go to the Friday mentored core sprints.
+- Drupalcon Europe will, we hope, be replaced by a Drupal Europe event in 2018. We are certainly hoping that this will include a Friday core mentored sprint as well.
+
+![Alex Burrows' tweet - beginning of the day at the Friday sprint](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/aburrows-tweet-empty-room-vienna.png)
 
 ## A final word in memory of J-P Stacey
 
