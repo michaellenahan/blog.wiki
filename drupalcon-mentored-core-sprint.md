@@ -20,7 +20,7 @@ Three quick notes here:
 
 - You do not need a Drupalcon ticket to go to the Friday mentored core sprints.
 - Drupalcon Europe will, we hope, be replaced by a Drupal Europe event in 2018. We are certainly hoping that this will include a Friday core mentored sprint as well.
-- If you are reading this and planning to be at [Drupal Nashville](https://events.drupal.org/nashville2018) then make sure you stay for the Friday.
+- If you are reading this and planning to be at [Drupal Nashville](https://events.drupal.org/nashville2018) then make sure you stay for the Friday!
 
 So, what makes this day so special? Here's what the Mentored Core Sprint Room looks like at 08:30 in the morning. If you look very closely you can see [Sutharsan](https://www.drupal.org/u/sutharsan) setting up his table.
 
