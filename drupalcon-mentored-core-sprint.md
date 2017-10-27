@@ -31,7 +31,9 @@ After an hour or two, this is what the same room looks like:
 ![Drupalcon Mentored Core Sprint Room](https://farm5.staticflickr.com/4408/23586895108_c29bee3c7f_z_d.jpg)
 ![Drupalcon Mentored Core Sprint Room](https://farm5.staticflickr.com/4507/37438776171_c38976c010_z_d.jpg)
 
-_Credit for the above photos goes to Amazee Labs._
+I'd like you to take a moment and think about these pictures for a while. The people you see in these photos have had a very long week, they are sleep deprived and really, really tired. So what's going on? What's making them so engaged?
+
+https://farm5.staticflickr.com/4441/23586888788_77302bc2fb_z_d.jpg)
 
 ## A final word in memory of J-P Stacey
 
@@ -45,3 +47,5 @@ at his table with exemplary grace and good humour. I was particularly struck
 by how quickly he gathered a group of enthusiastic people around him. Bye J-P,
 it was a true honour to have known you, if only once a year, in this particular
 context.
+
+_Credit to Amazee Labs for use of photos from the flickr stream: https://www.flickr.com/photos/amazeelabs/with/23586888788/ made available under the CC BY-NC-SA 2.0 licence._
