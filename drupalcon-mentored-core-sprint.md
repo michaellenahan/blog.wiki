@@ -2,7 +2,7 @@
 
 This is a blog post on a subject I'm so passionate about, that it's hard to put down in words the way I feel about it. That subject is the Friday Mentored Core Sprint at Drupalcon.
 
-In summary: participating at a large-scale mentoring event like this is one of the most valuable learning opportunities a career open-source software can provide. Take advantage of it, first as a participant and then, in future, once you have seen how it works, join the team of mentors.
+In summary: participating at a large-scale mentoring event like this is one of the most valuable learning opportunities a career open-source software can provide. Take advantage of it, first as a participant and then, in future, once you have seen how it works, you can join this team of mentors:
 
 ![Drupalcon Vienna RoySegall Tweet](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/drupalcon-vienna-roysegall-tweet.png)
 
