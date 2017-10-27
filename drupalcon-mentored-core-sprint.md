@@ -6,9 +6,9 @@ In summary: participating at a large-scale mentoring event like this is one of t
 
 ![Drupalcon Vienna RoySegall Tweet](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/drupalcon-vienna-roysegall-tweet.png)
 
-If you are a sales person or a project manager - the Friday at Drupalcon is meant exactly for you. Everything we do is centred around creating a friendly, non-intimidating atmosphere where you can get the help you need to make your first contribution to Drupal.
+The Friday mentored core sprint is not meant just for developers. If you are a sales person or a project manager - the Friday at Drupalcon is meant exactly for you. Everything we do is centred around creating a friendly, non-intimidating atmosphere where you can get the help you need to make your first contribution to Drupal.
 
-And: you will meet great people and work together with them. Read on ...
+And: you will simply meet great people and work together with them ...
 
 ## So, what actually happens on Friday at Drupalcon?
 
