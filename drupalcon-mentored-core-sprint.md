@@ -2,6 +2,8 @@
 
 ## A final word in memory of J-P Stacey
 
+![J-P Stacey](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/jpstacey.png)
+
 Last year at Drupalcon Dublin, I asked J-P to be my "mentor mentor" because
 I was so impressed by his gentle and unruffled style. He organized the team
 at his table with exemplary grace and good humour. I was particularly struck
