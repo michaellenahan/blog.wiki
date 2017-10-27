@@ -33,7 +33,7 @@ After an hour or two, this is what the same room looks like:
 
 I'd like you to take a moment and think about these pictures for a while. The people you see in these photos have had a very long week, they are sleep deprived and really, really tired. So what's going on? What's making them so engaged?
 
-https://farm5.staticflickr.com/4441/23586888788_77302bc2fb_z_d.jpg)
+![Drupalcon Mentored Core Sprint Room](https://farm5.staticflickr.com/4441/23586888788_77302bc2fb_z_d.jpg)
 
 ## A final word in memory of J-P Stacey
 
