@@ -50,4 +50,6 @@ by how quickly he gathered a group of enthusiastic people around him. Bye J-P,
 it was a true honour to have known you, if only once a year, in this particular
 context.
 
+***
+
 _Credit to Amazee Labs for use of photos from the flickr stream: https://www.flickr.com/photos/amazeelabs/with/23586888788/ made available under the [CC BY-NC-SA 2.0 licence](https://creativecommons.org/licenses/by-nc-sa/2.0/)._
