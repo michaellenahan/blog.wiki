@@ -25,6 +25,14 @@ So, what makes this day so special? Here's what the Mentored Core Sprint Room lo
 
 ![Alex Burrows' tweet - beginning of the day at the Friday sprint](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/aburrows-tweet-empty-room-vienna.png)
 
+After an hour or two, this is what the same room looks like:
+
+![Drupalcon Mentored Core Sprint Room](https://www.flickr.com/photos/amazeelabs/23586868428/in/photostream/)
+![Drupalcon Mentored Core Sprint Room](https://www.flickr.com/photos/amazeelabs/23586895108/in/photostream/)
+![Drupalcon Mentored Core Sprint Room](https://www.flickr.com/photos/amazeelabs/37438776171/in/photostream/)
+
+_Credit for these photos goes to Amazee Labs._
+
 ## A final word in memory of J-P Stacey
 
 While preparing this blog post I saw this tweet.
