@@ -28,10 +28,10 @@ So, what makes this day so special? Here's what the Mentored Core Sprint Room lo
 After an hour or two, this is what the same room looks like:
 
 ![Drupalcon Mentored Core Sprint Room](https://farm5.staticflickr.com/4414/23586868428_3fdc09a086_z_d.jpg)
-![Drupalcon Mentored Core Sprint Room](https://www.flickr.com/photos/amazeelabs/23586895108/in/photostream/)
-![Drupalcon Mentored Core Sprint Room](https://www.flickr.com/photos/amazeelabs/37438776171/in/photostream/)
+![Drupalcon Mentored Core Sprint Room](https://farm5.staticflickr.com/4408/23586895108_c29bee3c7f_z_d.jpg)
+![Drupalcon Mentored Core Sprint Room](https://farm5.staticflickr.com/4507/37438776171_c38976c010_z_d.jpg)
 
-_Credit for these photos goes to Amazee Labs._
+_Credit for the above photos goes to Amazee Labs._
 
 ## A final word in memory of J-P Stacey
 
