@@ -4,6 +4,8 @@ This is a blog post about a subject I'm so passionate about, that it's hard to p
 
 In summary: participating at a large-scale mentoring event like this is one of the most valuable learning opportunities a career open-source software can provide. Take advantage of it, first as a participant and then, in future, as a mentor.
 
+![Drupalcon Vienna RoySegall Tweet](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/drupalcon-vienna-roysegall-tweet.png)
+
 If you are a sales person or a project manager - the Friday at Drupalcon is meant exactly for you. Everything we do is centred around creating a friendly, non-intimidating atmosphere where you can get the help you need to make your first contribution to Drupal.
 
 And: you will meet great people and work together with them. Read on ...
