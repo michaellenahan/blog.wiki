@@ -38,6 +38,10 @@ I'd like you to take a moment and think about these pictures for a while. The pe
 
 This is my favourite photo, because it describes perfectly the beautiful chaos of the sprint room on Friday. Take a good look at this picture, and don't forget: most of the people sitting next to each other did not even know each other a few hours before. That is beautiful. In my opinion, if you come to Drupalcon and miss out on this, you are nuts.
 
+## What are these people working on? How is this whole thing organized?
+
+I'm glad you asked, because those will be the topics of the follow-up blog posts!
+
 ## A final word in memory of J-P Stacey
 
 While preparing this blog post I saw this tweet.
