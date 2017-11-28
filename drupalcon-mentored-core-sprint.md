@@ -16,7 +16,7 @@ If you are a sales person or a project manager - the Friday at Drupalcon is mean
 
 The Friday sprint at Drupalcon is brought to you by an amazing team of volunteers. Everything they do is centred around creating a friendly, non-intimidating atmosphere, where everyone feels welcome and productive. This is your chance to get the help you need to make your first contribution to Drupal.
 
-And - if that's not enough - you will simply meet great people, make new friends, and work together on Drupal Core with them ...
+And - if that's not enough - you will simply meet great people, make new friends, and work together on Drupal Core with them. Friendships are made on this day which last for years.
 
 ## So, what actually happens on Friday at Drupalcon?
 
