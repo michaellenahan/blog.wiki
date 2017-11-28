@@ -38,10 +38,11 @@ After an hour or two, this is what the same room looks like:
 
 ![Drupalcon Mentored Core Sprint Room](https://farm5.staticflickr.com/4414/23586868428_3fdc09a086_z_d.jpg)
 
-
+These photos make me feel hopeful and proud. They sum up for me what the Drupal community is about.
 
 ![Drupalcon Mentored Core Sprint Room](https://farm5.staticflickr.com/4408/23586895108_c29bee3c7f_z_d.jpg)
 
+People working together and helping each other to be successful. A buzz being created, without any status games or drama.
 
 ![Drupalcon Mentored Core Sprint Room](https://farm5.staticflickr.com/4507/37438776171_c38976c010_z_d.jpg)
 
