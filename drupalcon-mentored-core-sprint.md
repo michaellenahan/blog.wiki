@@ -50,7 +50,7 @@ I'd like you to take a moment and think about these pictures for a while. The pe
 
 ![Drupalcon Mentored Core Sprint Room](https://farm5.staticflickr.com/4441/23586888788_77302bc2fb_z_d.jpg)
 
-This is my favourite photo, because it describes perfectly the beautiful chaos of the sprint room on Friday. Take a good look at this picture, and don't forget: most of the people sitting next to each other did not even know each other a few hours before. That is beautiful. In my opinion, if you come to Drupalcon and miss out on this, you are nuts.
+This is my favourite photo, because it describes perfectly the beautiful chaos of the sprint room on Friday. Take a good look at this picture, and don't forget: most of the people sitting next to each other did not even know each other a few hours before. That is beautiful. In my opinion, if you come to Drupalcon and miss out on this, you're missing out on something really, really big.
 
 ## What are these people working on? How is this whole thing organized?
 
