@@ -42,7 +42,7 @@ These photos make me feel hopeful and proud. They sum up for me what the Drupal 
 
 ![Drupalcon Mentored Core Sprint Room](https://farm5.staticflickr.com/4408/23586895108_c29bee3c7f_z_d.jpg)
 
-People working together and helping each other to be successful. A buzz being created, without any status games or drama.
+People working together and helping each other to be successful.
 
 ![Drupalcon Mentored Core Sprint Room](https://farm5.staticflickr.com/4507/37438776171_c38976c010_z_d.jpg)
 
