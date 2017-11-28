@@ -1,26 +1,34 @@
 # Drupalcon mentored core sprint - get that Friday feeling!
 
-This is the first in a series of blog posts on a subject I'm so passionate about, that it's hard to put down in words the way I feel about it. That subject is the Friday Mentored Core Sprint at Drupalcon.
+This is the first in a series of blog posts on a subject I'm very passionate about. So much so, that it's hard to put down in words the way I feel about it. That subject is the Friday Mentored Core Sprint at Drupalcon.
 
-In summary: participating at a large-scale mentoring event like this is one of the most valuable learning opportunities a career open-source software can provide. Take advantage of it, first as a participant and then, in future, once you have seen how it works, you can join this team of mentors:
+TL;DR: participating at a large-scale mentoring event like this is one of the most valuable learning opportunities a career open-source software can provide. Take advantage of it, first as a participant and then, in future, once you have seen how it works, you can join this team of mentors:
 
 ![Drupalcon Vienna RoySegall Tweet](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/drupalcon-vienna-roysegall-tweet.png)
 
-The Friday mentored core sprint is not meant just for developers. If you are a sales person or a project manager - the Friday at Drupalcon is meant exactly for you. Everything we do is centred around creating a friendly, non-intimidating atmosphere where you can get the help you need to make your first contribution to Drupal.
+The Friday mentored core sprint is just for developers.
 
-And: you will simply meet great people and work together with them ...
+Let me repeat that:
+
+The Friday mentored core sprint is not just for developers.
+
+If you are a sales person or a project manager - the Friday at Drupalcon is meant *exactly* for you, and you are welcome to come along and join it whatever your skill set is.
+
+The Friday sprint at Drupalcon is brought to you by an amazing team of volunteers. Everything they do is centred around creating a friendly, non-intimidating atmosphere, where everyone feels welcome and productive. This is your chance to get the help you need to make your first contribution to Drupal.
+
+And - if that's not enough - you will simply meet great people, make new friends, and work together on Drupal Core with them ...
 
 ## So, what actually happens on Friday at Drupalcon?
 
-I've been lucky enough in the past few years to have been supported by employer [erdfisch](https://erdfisch.de) so that I could go to Drupalcon Europe.
+I've been lucky enough in the past few years to have been supported by employer [erdfisch](https://erdfisch.de) so that I could go to Drupalcon.
 
 If I didn't have a ticket for Drupalcon, I would travel there anyway, just to take part on the Friday, because it is the highlight of my professional year.
 
 Three quick notes here:
 
 - You do not need a Drupalcon ticket to go to the Friday mentored core sprints.
-- Drupalcon Europe will, we hope, be replaced by a Drupal Europe event in 2018. We are certainly hoping that this will include a Friday core mentored sprint as well.
 - If you are reading this and planning to be at [Drupal Nashville](https://events.drupal.org/nashville2018) then make sure you stay for the Friday!
+- Drupalcon Europe will, we hope, be replaced by a Drupal Europe event in 2018. We are certainly hoping that this will include a Friday core mentored sprint as well.
 
 So, what makes this day so special? Here's what the Mentored Core Sprint Room looks like at 08:30 in the morning. If you look very closely you can see [Sutharsan](https://www.drupal.org/u/sutharsan) setting up his table.
 
@@ -29,7 +37,12 @@ So, what makes this day so special? Here's what the Mentored Core Sprint Room lo
 After an hour or two, this is what the same room looks like:
 
 ![Drupalcon Mentored Core Sprint Room](https://farm5.staticflickr.com/4414/23586868428_3fdc09a086_z_d.jpg)
+
+
+
 ![Drupalcon Mentored Core Sprint Room](https://farm5.staticflickr.com/4408/23586895108_c29bee3c7f_z_d.jpg)
+
+
 ![Drupalcon Mentored Core Sprint Room](https://farm5.staticflickr.com/4507/37438776171_c38976c010_z_d.jpg)
 
 I'd like you to take a moment and think about these pictures for a while. The people you see in these photos have had a very long week, they are sleep deprived and really, really tired. So what's going on? What's making them so engaged?
