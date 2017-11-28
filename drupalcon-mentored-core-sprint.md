@@ -6,11 +6,11 @@ TL;DR: participating at a large-scale mentoring event like this is one of the mo
 
 ![Drupalcon Vienna RoySegall Tweet](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/drupalcon-vienna-roysegall-tweet.png)
 
-The Friday mentored core sprint is just for developers.
+The Friday mentored core sprint is not just for developers.
 
 Let me repeat that:
 
-The Friday mentored core sprint is not just for developers.
+The Friday mentored core sprint is *not* just for developers. It's for sales people, project managers, in fact anybody in the Drupal world who wants to learn about contributing.
 
 If you are a sales person or a project manager - the Friday at Drupalcon is meant *exactly* for you, and you are welcome to come along and join it whatever your skill set is.
 
