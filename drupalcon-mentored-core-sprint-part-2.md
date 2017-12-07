@@ -37,7 +37,7 @@ You could just as easily join any other table, because your skills will be neede
 
 At this sprint, no-one works on their own. You work collaboratively in a small group (maybe 3-4 people). So, if you don't have coding or design skills, you will have someone alongside you who does, just like at work.
 
-Working together, you will learn how the Drupal issue queue works.
+Collaborating together, you will learn how the Drupal issue queue works.
 
 Even if you've been in the Drupal community for over a decade, just come along. Jump in. You'll enjoy it.
 
