@@ -24,3 +24,11 @@ To get productive, your laptop needs a local installation of Drupal. Don't have 
 ![Fatima's tweet - first time setup room](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/fatima-first-time-setup-tweet.png)
 
 After about half an hour, your laptop is now ready, and you can go to the sprint room to work on Drupal Core issues ...
+
+# You do not need to be a coder ...
+
+You do not need to be a coder to work on Drupal Core. Let's say, you're a project manager. You have skills in clarifying issues, deciding what needs to be done next. Taking a large problem and breaking it down into smaller problems that designers or developers can solve. This is what you do all day.
+
+Well that's what happens here at the Major Issue Triage table.
+
+![Major Issue Triage](https://www.flickr.com/photos/amazeelabs/23586892148/in/photostream/)
