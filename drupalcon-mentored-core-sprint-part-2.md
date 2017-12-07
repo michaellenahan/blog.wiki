@@ -55,6 +55,12 @@ Here's [Dries](https://www.drupal.org/user/1). He comes along and walks around, 
 
 ![Dries Buytaert](https://farm5.staticflickr.com/4480/36728866223_e6f8712a6c_z_d.jpg)
 
+This is what Drupal is about. It's not the code. It's these amazing people.
+
+![Cathy and Tim](https://farm5.staticflickr.com/4370/37399397291_b076369c7d_z_d.jpg)
+
+Next time. Just come. As a sprinter or a mentor. EVERYONE is welcome, we mean that.
+
 ***
 
 _Credit to [Amazee Labs](https://www.flickr.com/photos/amazeelabs/with/23586888788/) and [Roy Segall](https://www.flickr.com/photos/88908040@N08/) for use of photos from the Drupalcon Vienna flickr stream, made available under the [CC BY-NC-SA 2.0 licence](https://creativecommons.org/licenses/by-nc-sa/2.0/)._
