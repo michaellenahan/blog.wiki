@@ -43,7 +43,9 @@ Even if you've been in the Drupal community for over a decade, just come along. 
 
 ![Mark Hope's tweet - never too late](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/mark-hope-11-years-on-drupal.png)
 
+![Documentation table](https://farm5.staticflickr.com/4335/37368191172_38c2280ddb_z_d.jpg)
+
 
 ***
 
-_Credit to Amazee Labs for use of photos from the flickr stream: https://www.flickr.com/photos/amazeelabs/with/23586888788/ made available under the [CC BY-NC-SA 2.0 licence](https://creativecommons.org/licenses/by-nc-sa/2.0/)._
+_Credit to [Amazee Labs](https://www.flickr.com/photos/amazeelabs/with/23586888788/) and [Roy Segall](https://www.flickr.com/photos/88908040@N08/) for use of photos from the Drupalcon Vienna flickr stream, made available under the [CC BY-NC-SA 2.0 licence](https://creativecommons.org/licenses/by-nc-sa/2.0/)._
