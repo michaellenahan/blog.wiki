@@ -66,7 +66,7 @@ I'm glad you asked, because those will be the topics of the follow-up blog posts
 
 ## A final word in memory of J-P Stacey
 
-While preparing this blog post I saw this tweet.
+While preparing this, I saw this tweet.
 
 ![J-P Stacey](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/jpstacey.png)
 
