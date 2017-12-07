@@ -1,1 +1,15 @@
 # Drupalcon mentored core sprint - part 2 - your experience as a participant
+
+Hello! You've arrived at part 2 of a series of 3 blog posts about the Mentored Core Sprint, which traditionally takes place every Friday at Drupalcon.
+
+If you haven't already, please go back and read part 1.
+
+So, you may be the kind of person who usually stays away from the Sprint Room at Drupal events. We understand. You would like to find something to work on, but when you step in the room, you get the feeling you're interrupting something really important that you don't understand.
+
+It's okay. We've all been there.
+
+That's why the Drupal Community invented the Mentored Core Sprint. If you stay for this sprint day, you will be among friends. You can ask any question you like. The venue is packed with people who want to make it a useful experience for you.
+
+# Need a local Drupal installation? Come to the first-time setup workshop
+
+![Fatima's tweet - first time setup room](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/fatima-first-time-setup-tweet.png)
