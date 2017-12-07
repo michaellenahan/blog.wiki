@@ -51,6 +51,9 @@ This is one of the most experienced mentors, [Valery Lourie (valthebald)](https:
 
 ![valthebald](https://farm5.staticflickr.com/4408/36728858593_52da495356_z_d.jpg)
 
+Here's [Dries](https://www.drupal.org/user/1). He comes along and walks around, no one takes any notice because they are too engaged and too busy. And so he gets to talk to people without being interrupted.
+
+![Dries Buytaert](https://farm5.staticflickr.com/4480/36728866223_e6f8712a6c_z_d.jpg)
 
 ***
 
