@@ -31,4 +31,4 @@ You do not need to be a coder to work on Drupal Core. Let's say, you're a projec
 
 Well that's what happens here at the Major Issue Triage table.
 
-![Major Issue Triage](https://www.flickr.com/photos/amazeelabs/23586892148/in/photostream/)
+![Major Issue Triage](https://farm5.staticflickr.com/4464/23586892148_3b3eaf4a30_z_d.jpg)
