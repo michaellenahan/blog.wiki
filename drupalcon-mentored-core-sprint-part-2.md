@@ -43,7 +43,7 @@ Even if you've been in the Drupal community for over a decade, just come along. 
 
 ![Mark Hope's tweet - never too late](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/mark-hope-11-years-on-drupal.png)
 
-A very welcoming place to start contributing is to work on Drupal documentation. This is how I made my first contribution, at Drupalcon London in 2011.
+A very welcoming place to start contributing is to work on Drupal documentation. This is how I made my first contribution, at Drupalcon London in 2011. In Vienna, this table was mentored by ![Amber Matz from Drupalize.Me](https://www.drupal.org/u/amber-himes-matz).
 
 ![Documentation table](https://farm5.staticflickr.com/4335/37368191172_38c2280ddb_z_d.jpg)
 
