@@ -22,3 +22,5 @@ To get productive, your laptop needs a local installation of Drupal. Don't have 
 # Need a local Drupal installation? Come to the first-time setup workshop
 
 ![Fatima's tweet - first time setup room](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/fatima-first-time-setup-tweet.png)
+
+After about half an hour, your laptop is now ready, and you can go to the sprint room ...
