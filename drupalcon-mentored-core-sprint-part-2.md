@@ -17,7 +17,7 @@ All you need in order to take part in the first-time mentored sprint are two thi
 - Your self, a human who is interested in Drupal
 - Your laptop
 
-To get productive, your laptop needs a local installation of Drupal. Don't have one yet? Well then you can get one at the first-time setup workshop!
+To get productive, your laptop needs a local installation of Drupal. Don't have one yet? Well, it's your lucky day because you can your Windows or Mac laptop set up at the first-time setup workshop!
 
 # Need a local Drupal installation? Come to the first-time setup workshop
 
