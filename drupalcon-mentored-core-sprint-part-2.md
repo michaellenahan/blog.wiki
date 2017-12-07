@@ -1,1 +1,1 @@
-drupalcon-mentored-core-sprint-part-2
+# Drupalcon mentored core sprint - part 2 - your experience as a participant
