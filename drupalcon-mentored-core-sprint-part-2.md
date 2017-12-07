@@ -47,6 +47,10 @@ A very welcoming place to start contributing is to work on Drupal documentation.
 
 ![Documentation table](https://farm5.staticflickr.com/4335/37368191172_38c2280ddb_z_d.jpg)
 
+This is one of the most experience mentors, [Valery Lourie (valthebald)](https://www.drupal.org/u/valthebald). We'll meet him again in part 3, when we come to the Drupalcon Vienna live commit.
+
+![valthebald](https://farm5.staticflickr.com/4408/36728858593_52da495356_z_d.jpg)
+
 
 ***
 
