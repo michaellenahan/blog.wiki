@@ -10,6 +10,15 @@ It's okay. We've all been there.
 
 That's why the Drupal Community invented the Mentored Core Sprint. If you stay for this sprint day, you will be among friends. You can ask any question you like. The venue is packed with people who want to make it a useful experience for you.
 
+# Come as you are
+
+All you need in order to take part in the first-time mentored sprint are two things:
+
+- Your self, a human who is interested in Drupal
+- Your laptop
+
+To get productive, your laptop needs a local installation of Drupal. Don't have one yet? Well then you can get one at the first-time setup workshop!
+
 # Need a local Drupal installation? Come to the first-time setup workshop
 
 ![Fatima's tweet - first time setup room](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/fatima-first-time-setup-tweet.png)
