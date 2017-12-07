@@ -33,6 +33,17 @@ Well that's what happens here at the Major Issue Triage table.
 
 ![Major Issue Triage](https://farm5.staticflickr.com/4464/23586892148_3b3eaf4a30_z_d.jpg)
 
+You could just as easily join any other table, because your skills will be needed there, as well.
+
+At this sprint, no-one works on their own. You work collaboratively in a small group (maybe 3-4 people). So, if you don't have coding or design skills, you will have someone alongside you who does, just like at work.
+
+Working together, you will learn how the Drupal issue queue works.
+
+Even if you've been in the Drupal community for over a decade, just come along. Jump in. You'll enjoy it.
+
+![Mark Hope's tweet - never too late](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/mark-hope-11-years-on-drupal.png)
+
+
 ***
 
 _Credit to Amazee Labs for use of photos from the flickr stream: https://www.flickr.com/photos/amazeelabs/with/23586888788/ made available under the [CC BY-NC-SA 2.0 licence](https://creativecommons.org/licenses/by-nc-sa/2.0/)._
