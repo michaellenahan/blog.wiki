@@ -1,4 +1,4 @@
-# Drupalcon mentored core sprint - part 2 - your experience as a participant
+## Drupalcon mentored core sprint - part 2 - your experience as a sprinter
 
 Hello! You've arrived at part 2 of a series of 3 blog posts about the Mentored Core Sprint, which traditionally takes place every Friday at Drupalcon.
 
