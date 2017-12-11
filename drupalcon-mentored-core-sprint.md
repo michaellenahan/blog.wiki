@@ -60,7 +60,7 @@ So what's going on? What's making them so engaged?
 
 This is my favourite photo, because it describes perfectly the beautiful chaos of the sprint room on Friday.
 
-Take a good look at this picture, and don't forget: most of the people sitting next to each other did not even know each other a few hours before. That is beautiful. In my humble opinion, if you come to Drupalcon and miss out on this, you're missing out on something really, really big.
+Here's another thing: most of the people sitting next to each other did not even _know_ each other a few hours before. That is beautiful. In my humble opinion, if you come to Drupalcon and miss out on this, you're missing out on something important, something potentially life-changing.
 
 ## What are these people working on? How is this whole thing organized?
 
