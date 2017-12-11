@@ -1,4 +1,4 @@
-# Drupalcon mentored core sprint - get that Friday feeling!
+## Drupalcon mentored core sprint - get that Friday feeling!
 
 This is the first in a series of blog posts on a subject I'm very passionate about. So much so, that it's hard to put down in words the way I feel about it. That subject is the Friday Mentored Core Sprint at Drupalcon.
 
