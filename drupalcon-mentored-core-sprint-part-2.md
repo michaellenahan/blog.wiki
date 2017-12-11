@@ -31,9 +31,9 @@ After about half an hour, your laptop is now ready, and you can go to the sprint
 
 ## You do not need to be a coder ...
 
-You do not need to be a coder to work on Drupal Core. Let's say, you're a project manager. You have skills in clarifying issues, deciding what needs to be done next. Taking a large problem and breaking it down into smaller problems that designers or developers can solve. This is what you do all day.
+You do not need to be a coder to work on Drupal Core. Let's say, you're a project manager. You have skills in clarifying issues, deciding what needs to be done next, managing developers, and herding cats. You're great at taking large problems and breaking them down into smaller problems that designers or developers can solve. This is what you do all day when you're at work.
 
-Well that's what happens here at the Major Issue Triage table.
+Well, that's also what happens here at the Major Issue Triage table!
 
 ![Major Issue Triage](https://farm5.staticflickr.com/4464/23586892148_3b3eaf4a30_z_d.jpg)
 
