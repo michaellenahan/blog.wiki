@@ -10,13 +10,13 @@ Take advantage of it: come along first as a participant - and then, in future, o
 
 ![Drupalcon Vienna RoySegall Tweet](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/drupalcon-vienna-roysegall-tweet.png)
 
-The Friday mentored core sprint is not just for developers.
+# The Drupalcon mentored core sprint is not just for developers.
 
 Let me repeat that:
 
-The Friday mentored core sprint is *not* just for developers. It's for sales people, project managers, in fact anybody in the Drupal world who wants to learn about contributing.
+The Drupalcon mentored core sprint is *not* just for developers. It's for sales people, project managers, freelancers, site builders - in fact *anybody* in the Drupal world who wants to learn about contributing.
 
-If you are a sales person or a project manager - the Friday at Drupalcon is meant *exactly* for you, and you are welcome to come along and join in. Whatever your skill set is, Drupal needs you!
+If you are a sales person or a project manager or a site builder - the Friday at Drupalcon is meant *exactly* for you, and you are welcome to come along and join in. Whatever your skill set is, Drupal needs you!
 
 The Friday sprint at Drupalcon is brought to you by an amazing team of volunteers. Everything they do is centred around creating a friendly, non-intimidating atmosphere, so that everyone feels welcomed and productive.
 
