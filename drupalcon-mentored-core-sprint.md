@@ -10,7 +10,7 @@ Take advantage of it: come along first as a participant - and then, in future, o
 
 ![Drupalcon Vienna RoySegall Tweet](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/drupalcon-vienna-roysegall-tweet.png)
 
-# The Drupalcon mentored core sprint is not just for developers.
+## The Drupalcon mentored core sprint is not just for developers.
 
 Let me repeat that:
 
