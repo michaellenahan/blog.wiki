@@ -50,7 +50,7 @@ These photos make me feel hopeful and proud. They sum up for me what the Drupal 
 
 ![Drupalcon Mentored Core Sprint Room](https://farm5.staticflickr.com/4408/23586895108_c29bee3c7f_z_d.jpg)
 
-I'd like you to take a moment and think about these pictures for a while. The people you see in these photos have had a very long week, they are sleep deprived and really, really tired. (Last night was Trivia Night).
+I'd like you to take a moment and really look at these pictures for a while. The people you see in these photos have had a very long week, they are sleep deprived and very, very tired. (Last night was Trivia Night).
 
 ![Drupalcon Mentored Core Sprint Room](https://farm5.staticflickr.com/4507/37438776171_c38976c010_z_d.jpg)
 
