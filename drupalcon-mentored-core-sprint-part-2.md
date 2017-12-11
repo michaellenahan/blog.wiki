@@ -43,7 +43,13 @@ But - you could just as easily join any other table, because your skills will be
 
 At this sprint, no-one works on their own. You work collaboratively in a small group (maybe 3-4 people). So, if you don't have coding or design skills, you will have someone alongside you who does, just like at work.
 
-Collaborating together, you will learn how the Drupal issue queue works.
+Collaborating together, you will learn how the Drupal issue queue works. You will, most likely, not fix any large issues during the sprint.
+
+## Learn the process of contributing
+
+Instead, you will learn the process of contributing to Drupal. You will learn how to use the issue queue so you can stay in touch with the friends you made today, so that you fix the issue over the coming weeks after Drupalcon.
+
+## It's never too late
 
 Even if you've been in the Drupal community for over a decade, just come along. Jump in. You'll enjoy it.
 
@@ -61,7 +67,7 @@ Here's [Dries](https://www.drupal.org/user/1). He comes along and walks around, 
 
 ![Dries Buytaert](https://farm5.staticflickr.com/4480/36728866223_e6f8712a6c_z_d.jpg)
 
-This is what Drupal is about. It's not the code. It's these amazing people.
+This is what Drupal is about. It's not the code. It's the people.
 
 ![Cathy and Tim](https://farm5.staticflickr.com/4370/37399397291_b076369c7d_z_d.jpg)
 
