@@ -2,7 +2,7 @@
 
 This is the first in a series of blog posts on a subject I'm very passionate about. So much so, that it's hard to put down in words the way I feel about it. That subject is the Friday Mentored Core Sprint at Drupalcon.
 
-TL;DR: participating at a large-scale mentoring event like this is an incredible experience. In fact, it is one of the most valuable learning opportunities you will have in your career.
+**TL;DR:** participating at a large-scale mentoring event like this is an incredible experience. In fact, it is one of the most valuable learning opportunities you will have in your career.
 
 Take advantage of it: come along first as a participant - and then, in future, once you have seen how it works, you can join this team of mentors:
 
