@@ -42,7 +42,7 @@ Well, here's what the Mentored Core Sprint Room looks like at 08:30 in the morni
 
 ![Alex Burrows' tweet - beginning of the day at the Friday sprint](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/aburrows-tweet-empty-room-vienna.png)
 
-After an hour or two, this is what the same room looks like:
+After an hour or two, this is what that very same room looks like:
 
 ![Drupalcon Mentored Core Sprint Room](https://farm5.staticflickr.com/4414/23586868428_3fdc09a086_z_d.jpg)
 
