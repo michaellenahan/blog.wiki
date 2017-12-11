@@ -37,7 +37,9 @@ Well, that's also what happens here at the Major Issue Triage table!
 
 ![Major Issue Triage](https://farm5.staticflickr.com/4464/23586892148_3b3eaf4a30_z_d.jpg)
 
-You could just as easily join any other table, because your skills will be needed there, as well.
+But - you could just as easily join any other table, because your skills will be needed there, as well!
+
+## Never Drupal alone
 
 At this sprint, no-one works on their own. You work collaboratively in a small group (maybe 3-4 people). So, if you don't have coding or design skills, you will have someone alongside you who does, just like at work.
 
