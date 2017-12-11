@@ -4,13 +4,15 @@ Hello! You've arrived at part 2 of a series of 3 blog posts about the Mentored C
 
 If you haven't already, please go back and read part 1.
 
+![Drupalcon Mentored Core Sprint Room](https://farm5.staticflickr.com/4441/23586888788_77302bc2fb_z_d.jpg)
+
 So, you may be the kind of person who usually stays away from the Sprint Room at Drupal events. We understand. You would like to find something to work on, but when you step in the room, you get the feeling you're interrupting something really important that you don't understand.
 
 It's okay. We've all been there.
 
 That's why the Drupal Community invented the Mentored Core Sprint. If you stay for this sprint day, you will be among friends. You can ask any question you like. The venue is packed with people who want to make it a useful experience for you.
 
-# Come as you are
+## Come as you are
 
 All you need in order to take part in the first-time mentored sprint are two things:
 
