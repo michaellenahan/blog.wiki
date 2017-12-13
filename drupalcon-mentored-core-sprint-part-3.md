@@ -14,8 +14,6 @@ In the exhibition hall, there is a Mentors' Table. Go and say hello, it's a good
 
 ![Drupal mentoring cards and badges](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/mentoring-cards.jpg)
 
-
-
 ## I want to be a mentor!
 
 Sign up here: https://events.drupal.org/nashville2018/sign-be-mentor - you will get regular emails telling you what you need to do.
@@ -25,5 +23,7 @@ Go to Mentor Orientation and Issue Triage sessions during the week.
 Show up on the morning of the sprint day for your briefing.
 
 ![Rachel briefing the team](https://farm5.staticflickr.com/4473/36768499143_c066249ee7_z_d.jpg)
+
+Then, have a great day.
 
 ![drupalero's tweet](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/drupalero-tweet-mentoring-personal-highlight.png)
