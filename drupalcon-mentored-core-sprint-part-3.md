@@ -18,6 +18,6 @@ That's great!
 
 ## I want to be a mentor!
 
-Sign up here: https://events.drupal.org/nashville2018/sign-be-mentor
+Sign up here: https://events.drupal.org/nashville2018/sign-be-mentor - you will get regular emails telling you what you need to do.
 
 ![drupalero's tweet](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/drupalero-tweet-mentoring-personal-highlight.png)
