@@ -20,4 +20,10 @@ That's great!
 
 Sign up here: https://events.drupal.org/nashville2018/sign-be-mentor - you will get regular emails telling you what you need to do.
 
+Go to Mentor Orientation and Issue Triage sessions during the week.
+
+Show up on the morning of the sprint day for your briefing.
+
+![Rachel briefing the team](![Drupalcon Mentored Core Sprint Room](https://farm5.staticflickr.com/4441/23586888788_77302bc2fb_z_d.jpg)
+
 ![drupalero's tweet](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/drupalero-tweet-mentoring-personal-highlight.png)
