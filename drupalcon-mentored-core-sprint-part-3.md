@@ -4,6 +4,8 @@ Hi there! This is part 3 of a series of 3 blog posts about the Drupal Mentored C
 
 ## The live core commit
 
+[Drupal Core Live Commit](https://farm5.staticflickr.com/4339/37438785781_cbf7456f5b_z_d.jpg)
+
 **Call to action:** If you are planning to go to [Drupalcon Nashville](https://events.drupal.org/nashville2018), please be sure to extend your stay to cover the Sprint Day on Friday, April 13. You will not regret it.
 
 ## I missed out last time, but I'm going to be there this time. I want to be a sprinter!
