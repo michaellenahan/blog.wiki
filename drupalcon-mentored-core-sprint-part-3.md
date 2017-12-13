@@ -31,3 +31,5 @@ Show up on the morning of the sprint day for your briefing.
 Then, have a great day.
 
 ![drupalero's tweet](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/drupalero-tweet-mentoring-personal-highlight.png)
+
+Cathy https://www.flickr.com/photos/amazeelabs/37438779431/in/album-72157689009939396/
