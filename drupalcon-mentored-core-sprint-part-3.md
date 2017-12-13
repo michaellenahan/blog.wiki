@@ -24,6 +24,6 @@ Go to Mentor Orientation and Issue Triage sessions during the week.
 
 Show up on the morning of the sprint day for your briefing.
 
-![Rachel briefing the team](![Drupalcon Mentored Core Sprint Room](https://farm5.staticflickr.com/4441/23586888788_77302bc2fb_z_d.jpg)
+![Rachel briefing the team](https://farm5.staticflickr.com/4473/36768499143_c066249ee7_z_d.jpg)
 
 ![drupalero's tweet](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/drupalero-tweet-mentoring-personal-highlight.png)
