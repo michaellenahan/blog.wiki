@@ -2,6 +2,11 @@
 
 This is the first in a series of blog posts on a subject I'm very passionate about. So much so, that it's hard to put down in words the way I feel about it. That subject is the Friday Mentored Core Sprint at Drupalcon.
 
+This is a three-part blog post series:
+You're currently reading part one
+[Part two is here]()
+Part three is coming soon
+
 **Call to action:** If you are planning to go to [Drupalcon Nashville](https://events.drupal.org/nashville2018), please be sure to extend your stay to cover the Sprint Day on Friday, April 13. You will not regret it.
 
 **TL;DR:** participating at a large-scale mentoring event like this is an incredible experience. In fact, it is one of the most valuable learning opportunities you will have in your career.
