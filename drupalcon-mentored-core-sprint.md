@@ -4,7 +4,7 @@ This is the first in a series of blog posts on a subject I'm very passionate abo
 
 This is the first post a three-part blog post series:  
 You're currently reading part one  
-[Part two is here]()  
+[Part two is here](https://erdfisch.de/en/drupalcon-mentored-core-sprint-part-2-your-experience-sprinter)  
 Part three is coming soon
 
 **Call to action:** If you are planning to go to [Drupalcon Nashville](https://events.drupal.org/nashville2018), please be sure to extend your stay to cover the Sprint Day on Friday, April 13. You will not regret it.
@@ -71,9 +71,9 @@ Here's another thing: most of the people sitting next to each other did not even
 
 I'm glad you asked, because those will be the topics of the follow-up blog posts!
 
-This is a three-part blog post series:
-You're currently reading part one
-[Part two is here]()
+This is a three-part blog post series:  
+You're currently reading part one  
+[Part two is here](https://erdfisch.de/en/drupalcon-mentored-core-sprint-part-2-your-experience-sprinter)  
 Part three is coming soon
 
 ## A final word in memory of J-P Stacey
