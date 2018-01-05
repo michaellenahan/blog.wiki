@@ -2,7 +2,7 @@
 
 Hello! You've arrived at part 2 of a series of 3 blog posts about the Mentored Core Sprint, which traditionally takes place every Friday at Drupalcon.
 
-If you haven't already, please go back and read part 1.
+If you haven't already, [please go back and read part 1](https://erdfisch.de/en/drupalcon-mentored-core-sprint-get-friday-feeling).
 
 ![Drupalcon Mentored Core Sprint Room](https://farm5.staticflickr.com/4441/23586888788_77302bc2fb_z_d.jpg)
 
@@ -67,11 +67,16 @@ Here's [Dries](https://www.drupal.org/user/1). He comes along and walks around, 
 
 ![Dries Buytaert](https://farm5.staticflickr.com/4480/36728866223_e6f8712a6c_z_d.jpg)
 
-This is what Drupal is about. It's not the code. It's the people.
+This is what Drupal is about. It's not about the code. It's about the people.
 
 ![Cathy and Tim](https://farm5.staticflickr.com/4370/37399397291_b076369c7d_z_d.jpg)
 
 Next time. Just come. As a sprinter or a mentor. EVERYONE is welcome, we mean that.
+
+This is a three-part blog post series:
+[Part one is here](https://erdfisch.de/en/drupalcon-mentored-core-sprint-get-friday-feeling)
+You've just finished reading part two
+Part three is coming soon
 
 ***
 
