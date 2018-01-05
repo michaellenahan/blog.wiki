@@ -74,8 +74,8 @@ This is what Drupal is about. It's not about the code. It's about the people.
 Next time. Just come. As a sprinter or a mentor. EVERYONE is welcome, we mean that.
 
 This is a three-part blog post series:
-[Part one is here](https://erdfisch.de/en/drupalcon-mentored-core-sprint-get-friday-feeling)
-You've just finished reading part two
+[Part one is here](https://erdfisch.de/en/drupalcon-mentored-core-sprint-get-friday-feeling)  
+You've just finished reading part two  
 Part three is coming soon
 
 ***
