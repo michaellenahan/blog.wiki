@@ -2,7 +2,7 @@
 
 This is the first in a series of blog posts on a subject I'm very passionate about. So much so, that it's hard to put down in words the way I feel about it. That subject is the Friday Mentored Core Sprint at Drupalcon.
 
-This is a three-part blog post series:  
+This is the first post a three-part blog post series:  
 You're currently reading part one  
 [Part two is here]()  
 Part three is coming soon
@@ -70,6 +70,11 @@ Here's another thing: most of the people sitting next to each other did not even
 ## What are these people working on? How is this whole thing organized?
 
 I'm glad you asked, because those will be the topics of the follow-up blog posts!
+
+This is a three-part blog post series:
+You're currently reading part one
+[Part two is here]()
+Part three is coming soon
 
 ## A final word in memory of J-P Stacey
 
