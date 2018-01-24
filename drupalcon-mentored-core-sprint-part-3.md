@@ -40,11 +40,17 @@ Here is a list of some other issues that were worked on during the Friday sprint
 
 The live commit is a chance for us to celebrate the success of one team, but really all those who worked on the issues above deserve to be celebrated. Our measure for how successful the day has been is whether or not the participants return to the issues after the day is over, and keep using their contribution skills.
 
-**Call to action:** If you are planning to go to [Drupalcon Nashville](https://events.drupal.org/nashville2018), please be sure to extend your stay to cover the Sprint Day on Friday, April 13. You will not regret it.
+## Sign up to be a mentor
 
-## I missed out last time, but I'm going to be there this time. I want to be a sprinter!
+Are you coming to Nashville? Are you thinking, maybe I have the skills to be a mentor? That's great!
 
-That's great!
+[Sign up to be a mentor here](https://events.drupal.org/nashville2018/sign-be-mentor).
+
+After that, you will get regular emails with instructions on how to prepare for the Mentored Core Sprint.
+
+Don't feel that you need to know the answers to everything in order to be a mentor. You will always have other mentors around you, people you can ask for help when you get stuck.
+
+
 
 ## What to do at Drupalcon
 
