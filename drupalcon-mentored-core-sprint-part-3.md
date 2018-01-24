@@ -60,18 +60,12 @@ Keep an eye out on the BoFs board during the week. There are special meetings to
 
 ![valthebald's novice issues triage tweet](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/valthebald-tweet-novice-issues-triage.png)
 
-Then, show up on sprint day and have a great time.
+## Then, show up bright and early on sprint day and have a great time
 
-## I want to be a mentor!
-
-Sign up here: https://events.drupal.org/nashville2018/sign-be-mentor - you will get regular emails telling you what you need to do.
-
-Go to Mentor Orientation and Issue Triage sessions during the week.
-
-Show up on the morning of the sprint day for your briefing.
+You'll be wearing the best t-shirt in town.
 
 ![Rachel briefing the team](https://farm5.staticflickr.com/4473/36768499143_c066249ee7_z_d.jpg)
 
-Then, have a great day.
+Here is Rachel, briefing the team before the day starts.
 
 ![drupalero's tweet](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/drupalero-tweet-mentoring-personal-highlight.png)
