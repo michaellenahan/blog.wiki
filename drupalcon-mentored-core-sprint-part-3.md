@@ -6,7 +6,7 @@ If you want to read what came before, here you go:
 [Part one is here](https://erdfisch.de/en/drupalcon-mentored-core-sprint-get-friday-feeling)  
 [Part two is here](https://erdfisch.de/en/drupalcon-mentored-core-sprint-part-2-your-experience-sprinter)  
 
-In this blog post, I would like to show you a little of what happens behind the scenes.
+In this blog post, I would like to show you a little of what happens behind the scenes at the Drupalcon Friday contribution sprint.
 
 ## The live core commit
 
