@@ -22,17 +22,17 @@ The thing about the live commit, is that anybody in the room could have been the
 
 Here is a list of some other issues that were worked on during the Friday sprint at Vienna. Some are still being worked on, even now. The point here is that progress was made on these issues and new contributors helped to move them forward:
 
-[Coding Standards](https://www.drupal.org/node/2901726)
-[DbLog erroring](https://www.drupal.org/node/2481349)
-[SettingsTray disappearing](https://www.drupal.org/node/2793141)
-[Add @internal to Form classes](https://www.drupal.org/node/2873696)
-[Table drag](https://www.drupal.org/node/2725259)
-[Batch missing title on screen](https://www.drupal.org/node/2744663)
-[Url alias for private file uploads](https://www.drupal.org/node/2902069)
-[Remove #size](https://www.drupal.org/node/2193271)
-[Views DISTINCT multilngual](https://www.drupal.org/node/2894688)
-[Toolbar uncacheable page](https://www.drupal.org/node/2899392)
-[spelling"therefor"](https://www.drupal.org/node/2857789#comment-12279363)
+[Coding Standards](https://www.drupal.org/node/2901726)  
+[DbLog erroring](https://www.drupal.org/node/2481349)  
+[SettingsTray disappearing](https://www.drupal.org/node/2793141)  
+[Add @internal to Form classes](https://www.drupal.org/node/2873696)  
+[Table drag](https://www.drupal.org/node/2725259)  
+[Batch missing title on screen](https://www.drupal.org/node/2744663)  
+[Url alias for private file uploads](https://www.drupal.org/node/2902069)  
+[Remove #size](https://www.drupal.org/node/2193271)  
+[Views DISTINCT multilngual](https://www.drupal.org/node/2894688)  
+[Toolbar uncacheable page](https://www.drupal.org/node/2899392)  
+[spelling"therefor"](https://www.drupal.org/node/2857789#comment-12279363)  
 
 
 **Call to action:** If you are planning to go to [Drupalcon Nashville](https://events.drupal.org/nashville2018), please be sure to extend your stay to cover the Sprint Day on Friday, April 13. You will not regret it.
