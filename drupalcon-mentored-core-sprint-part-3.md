@@ -20,7 +20,7 @@ In Vienna, the issue that got committed was https://www.drupal.org/node/2912636,
 
 The thing about the live commit, is that anybody in the room could have been there. Behind the scenes, the mentoring team is working hard with the core committers to ensure that a commit can be safely made. This is a difficult task.
 
-Here is a list of some other issues that were worked on during the Friday sprint at Vienna. Some are still being worked on, even now. The point here is that progress was made on these issues and new contributors helped to move them forward:
+Here is a list of some other issues that were worked on during the Friday sprint at Vienna. Some are still being worked on, even now. The point here is that progress was made on these issues and new contributors helped to move them forward (take a look at what happened in these issues on 29 September, 2017:
 
 [Coding Standards](https://www.drupal.org/node/2901726)  
 [DbLog erroring](https://www.drupal.org/node/2481349)  
