@@ -1,6 +1,12 @@
 ## Drupalcon mentored core sprint - part 3 - what happens next?
 
-Hi there! This is part 3 of a series of 3 blog posts about the Drupal Mentored Core Sprint, which traditionally takes place every Friday at Drupalcon.
+Hi there! This is the third and final part of a series of blog posts about the Drupal Mentored Core Sprint, which traditionally takes place every Friday at Drupalcon.
+
+If you want to read what came before, here you go:
+[Part one is here](https://erdfisch.de/en/drupalcon-mentored-core-sprint-get-friday-feeling)
+[Part two is here](https://erdfisch.de/en/drupalcon-mentored-core-sprint-part-2-your-experience-sprinter)  
+
+In this blog post, I would like to show you a little of what happens behind the scenes.
 
 ## The live core commit
 
