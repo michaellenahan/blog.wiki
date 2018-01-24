@@ -50,13 +50,13 @@ After that, you will get regular emails with instructions on how to prepare for 
 
 Don't feel that you need to know the answers to everything in order to be a mentor. You will always have other mentors around you, people you can ask for help when you get stuck.
 
-
-
 ## What to do at Drupalcon
 
 In the exhibition hall, there is a Mentors' Table. Go and say hello, it's a good place to hang out. We have stickers for you, and mentoring cards explaining all the different tasks on offer ...
 
 ![Drupal mentoring cards and badges](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/mentoring-cards.jpg)
+
+Keep an eye out on the BoFs board during the week. There are special meetings to prepare first-time mentors, plus a meeting to do issue triage to determine good Novice issues.
 
 Then, show up on sprint day and have a great time.
 
