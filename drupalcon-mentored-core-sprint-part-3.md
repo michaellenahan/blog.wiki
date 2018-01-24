@@ -58,6 +58,8 @@ In the exhibition hall, there is a Mentors' Table. Go and say hello, it's a good
 
 Keep an eye out on the BoFs board during the week. There are special meetings to prepare first-time mentors, plus a meeting to do issue triage to determine good Novice issues.
 
+![valthebald's novice issues triage tweet](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/valthebald-tweet-novice-issues-triage.png)
+
 Then, show up on sprint day and have a great time.
 
 ## I want to be a mentor!
