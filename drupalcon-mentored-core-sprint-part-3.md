@@ -30,10 +30,11 @@ Here is a list of some other issues that were worked on during the Friday sprint
 [Batch missing title on screen](https://www.drupal.org/node/2744663)  
 [Url alias for private file uploads](https://www.drupal.org/node/2902069)  
 [Remove #size](https://www.drupal.org/node/2193271)  
-[Views DISTINCT multilngual](https://www.drupal.org/node/2894688)  
+[Views DISTINCT multilingual](https://www.drupal.org/node/2894688)  
 [Toolbar uncacheable page](https://www.drupal.org/node/2899392)  
 [spelling"therefor"](https://www.drupal.org/node/2857789#comment-12279363)  
 
+The live commit is a chance for us to celebrate the success of one team, but really all those who worked on the issues above deserve to be celebrated. Our measure for how successful the day has been is whether or not the participants return to the issues after the day is over, and keep using their contribution skills.
 
 **Call to action:** If you are planning to go to [Drupalcon Nashville](https://events.drupal.org/nashville2018), please be sure to extend your stay to cover the Sprint Day on Friday, April 13. You will not regret it.
 
