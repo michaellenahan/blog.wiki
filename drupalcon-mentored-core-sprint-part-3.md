@@ -66,6 +66,6 @@ You'll be wearing the best t-shirt in town.
 
 ![Rachel briefing the team](https://farm5.staticflickr.com/4473/36768499143_c066249ee7_z_d.jpg)
 
-Here is Rachel, briefing the team before the day starts.
+Here is [Rachel](https://www.drupal.org/u/rachel_norfolk), briefing the team before the day starts.
 
 ![drupalero's tweet](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/drupalero-tweet-mentoring-personal-highlight.png)
