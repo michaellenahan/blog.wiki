@@ -16,7 +16,7 @@ The day is completed by the core live commit. This is where one issue that was w
 
 In Vienna, the issue that got committed was https://www.drupal.org/node/2912636, the contributors on Friday were [gido](https://www.drupal.org/u/gido) and [wengerk](https://www.drupal.org/u/wengerk). They were mentored by the wonderful [valthebald](https://www.drupal.org/u/valthebald), who we met in [part two](https://erdfisch.de/en/drupalcon-mentored-core-sprint-part-2-your-experience-sprinter).
 
-
+![Drupal Core Live Commit](https://farm5.staticflickr.com/4490/37438787631_cb4501afe5_z_d.jpg)
 
 **Call to action:** If you are planning to go to [Drupalcon Nashville](https://events.drupal.org/nashville2018), please be sure to extend your stay to cover the Sprint Day on Friday, April 13. You will not regret it.
 
