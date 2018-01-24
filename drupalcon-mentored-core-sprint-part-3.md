@@ -12,6 +12,12 @@ In this blog post, I would like to show you a little of what happens behind the 
 
 ![Drupal Core Live Commit](https://farm5.staticflickr.com/4339/37438785781_cbf7456f5b_z_d.jpg)
 
+The day is completed by the core live commit. This is where one issue that was worked on during the day is committed to Drupal's git repository.
+
+In Vienna, the issue that got committed was https://www.drupal.org/node/2912636, the contributors on Friday were [gido](https://www.drupal.org/u/gido) and [wengerk](https://www.drupal.org/u/wengerk). They were mentored by the wonderful [valthebald](https://www.drupal.org/u/valthebald), who we met in [part two](https://erdfisch.de/en/drupalcon-mentored-core-sprint-part-2-your-experience-sprinter).
+
+
+
 **Call to action:** If you are planning to go to [Drupalcon Nashville](https://events.drupal.org/nashville2018), please be sure to extend your stay to cover the Sprint Day on Friday, April 13. You will not regret it.
 
 ## I missed out last time, but I'm going to be there this time. I want to be a sprinter!
