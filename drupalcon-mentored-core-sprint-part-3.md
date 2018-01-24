@@ -18,6 +18,10 @@ In Vienna, the issue that got committed was https://www.drupal.org/node/2912636,
 
 ![Drupal Core Live Commit](https://farm5.staticflickr.com/4490/37438787631_cb4501afe5_z_d.jpg)
 
+Here is the moment, where [lauriii](https://www.drupal.org/u/lauriii) committed the code to the 8.5.x branch of Drupal, ably assisted by [webchick](https://www.drupal.org/u/webchick):
+
+![Drupal Core Live Commit](https://farm5.staticflickr.com/4396/23586909578_afbdb26a9c_z_d.jpg)
+
 The thing about the live commit, is that anybody in the room could have been there. Behind the scenes, the mentoring team is working hard with the core committers to ensure that a commit can be safely made. This is a difficult task.
 
 Here is a list of some other issues that were worked on during the Friday sprint at Vienna. Some are still being worked on, even now. The point here is that progress was made on these issues and new contributors helped to move them forward (take a look at what happened in these issues on 29 September, 2017:
