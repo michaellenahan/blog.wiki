@@ -68,7 +68,7 @@ Here is [Rachel](https://www.drupal.org/u/rachel_norfolk), briefing the team bef
 
 ![drupalero's tweet](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/drupalero-tweet-mentoring-personal-highlight.png)
 
-Every year, we find a nice restaurant for the mentors' dinner. Thank you to some wonderful companies in the Drupal Community sponsored us last September in Vienna.
+Every year, after it's all over, we meet at a nice restaurant for the mentors' dinner. Thank you to some wonderful companies in the Drupal Community sponsored us last September in Vienna.
 
 ![rachel_norfolk dinner tweet](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/rachel-norfolk-dinner-tweet.png)
 
