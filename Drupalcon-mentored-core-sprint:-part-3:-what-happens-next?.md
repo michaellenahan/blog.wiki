@@ -40,7 +40,7 @@ The live commit is a chance for us to celebrate the success of one team, but rea
 
 ## Sign up to be a mentor
 
-Are you coming to Nashville? Are you thinking, maybe I have the skills to be a mentor? That's great!
+Are you coming to Nashville? Are you thinking, "maybe I have the skills to be a mentor"? That's great!
 
 [Sign up to be a mentor here](https://events.drupal.org/nashville2018/sign-be-mentor).
 
