@@ -80,4 +80,4 @@ There's a lot more to be said on this topic, but I'll leave it there. I hope I'v
 
 If you're going to Nashville (lucky you), then make sure you stay for the Friday as well.
 
-Wer're currently planning Drupal Europe, we will most definitely include a Mentored Contribution Day. See you there!
+Wer're currently planning Drupal Europe, we will most definitely include, at least, a Mentored Contribution Day. See you there!
