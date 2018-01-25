@@ -3,7 +3,7 @@ This is the first in a series of blog posts on a subject I'm very passionate abo
 This is the first post a three-part blog post series:  
 You're currently reading part one  
 [Part two is here](https://erdfisch.de/en/drupalcon-mentored-core-sprint-part-2-your-experience-sprinter)  
-Part three is coming soon
+[Part three is here](https://erdfisch.de/en/drupalcon-mentored-core-sprint-part-3-what-happens-next)
 
 **Call to action:** If you are planning to go to [Drupalcon Nashville](https://events.drupal.org/nashville2018), please be sure to extend your stay to cover the Sprint Day on Friday, April 13. You will not regret it.
 
