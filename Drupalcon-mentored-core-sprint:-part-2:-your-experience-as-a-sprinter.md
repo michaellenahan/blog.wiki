@@ -73,8 +73,8 @@ Next time. Just come. As a sprinter or a mentor. EVERYONE is welcome, we mean th
 
 This is a three-part blog post series:  
 [Part one is here](https://erdfisch.de/en/drupalcon-mentored-core-sprint-get-friday-feeling)  
-You've just finished reading part two  
-Part three is coming soon
+You've just finished reading part two,  
+[So now you can go and read part three](https://erdfisch.de/en/drupalcon-mentored-core-sprint-part-3-what-happens-next)
 
 ***
 
