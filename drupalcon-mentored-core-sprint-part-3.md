@@ -73,3 +73,9 @@ Here is [Rachel](https://www.drupal.org/u/rachel_norfolk), briefing the team bef
 Every year, we find a nice restaurant for the mentors' dinner. Thank you to some wonderful companies in the Drupal Community sponsored us last September in Vienna.
 
 ![rachel_norfolk dinner tweet](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/rachel-norfolk-dinner-tweet.png)
+
+## So, that's a wrap!
+
+There's a lot more to be said on this topic, but I'll leave it there. I hope I've been able to persuade you to give the Friday core sprint a try, as a participant or as a mentor. It's worth it.
+
+If you're going to Nashville (lucky you), then make sure you stay for the Friday as well. Have fun, and I'll see you at Drupal Europe!
