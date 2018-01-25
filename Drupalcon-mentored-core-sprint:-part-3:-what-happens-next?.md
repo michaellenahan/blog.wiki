@@ -16,7 +16,7 @@ In Vienna, the issue that got committed was https://www.drupal.org/node/2912636,
 
 ![Drupal Core Live Commit](https://farm5.staticflickr.com/4490/37438787631_cb4501afe5_z_d.jpg)
 
-Here is the moment, where [lauriii](https://www.drupal.org/u/lauriii) committed the code to the 8.5.x branch of Drupal, ably assisted by [webchick](https://www.drupal.org/u/webchick):
+This is the moment, when [lauriii](https://www.drupal.org/u/lauriii) committed the code to the 8.5.x branch of Drupal, ably assisted by [webchick](https://www.drupal.org/u/webchick):
 
 ![Drupal Core Live Commit](https://farm5.staticflickr.com/4396/23586909578_afbdb26a9c_z_d.jpg)
 
