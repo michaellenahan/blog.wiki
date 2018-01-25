@@ -76,6 +76,10 @@ Every year, after it's all over, we meet at a nice restaurant for the mentors' d
 
 There's a lot more to be said on this topic, but I'll leave it there. I hope I've been able to persuade you to give the Friday core sprint a try, as a participant or as a mentor. It's worth it.
 
-If you're going to Nashville (lucky you), then make sure you stay for the Friday as well.
+If you're going to [Nashville](https://events.drupal.org/nashville2018) (lucky you), then make sure you stay for the Friday as well.
 
-We're currently planning Drupal Europe, we will most definitely include, at least, a Mentored Contribution Day. See you there!
+We're currently planning [Drupal Europe](http://www.drupaleurope.org). We will most definitely include a Mentored Contribution Day! See you there!
+
+***
+
+_Credit to [Amazee Labs](https://www.flickr.com/photos/amazeelabs/with/23586888788/) and [Roy Segall](https://www.flickr.com/photos/88908040@N08/) for use of photos from the Drupalcon Vienna flickr stream, made available under the [CC BY-NC-SA 2.0 licence](https://creativecommons.org/licenses/by-nc-sa/2.0/)._
