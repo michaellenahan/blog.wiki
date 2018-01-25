@@ -20,9 +20,9 @@ This is the moment, when [lauriii](https://www.drupal.org/u/lauriii) committed t
 
 ![Drupal Core Live Commit](https://farm5.staticflickr.com/4396/23586909578_afbdb26a9c_z_d.jpg)
 
-The thing about the live commit, is that anybody in the room could have been there. Behind the scenes, the mentoring team is working hard with the core committers to ensure that a commit can be safely made. This is a difficult task.
+Here's the thing about the live commit: anybody in the room could have been up there on stage. Behind the scenes, the mentoring team has been working hard with the core committers to ensure that a commit can be safely made. This is a difficult task: Drupal is a complicated system, it's interesting to see just how much thought needs to go into a seemingly simple commit.
 
-Here is a list of some other issues that were worked on during the Friday sprint at Vienna. Some are still being worked on, even now. The point here is that progress was made on these issues and new contributors helped to move them forward (take a look at what happened in these issues on 29 September, 2017:
+Below is a list of some other issues that were worked on during the Friday sprint at Vienna. Some have since been committed, others still being worked on, even now. The point here is that progress was made on these issues and new contributors helped to move them forward (take a look at what happened in these issues on 29 September, 2017):
 
 [Coding Standards](https://www.drupal.org/node/2901726)  
 [DbLog erroring](https://www.drupal.org/node/2481349)  
