@@ -48,6 +48,12 @@ After that, you will get regular emails with instructions on how to prepare for 
 
 Don't feel that you need to know the answers to everything in order to be a mentor. You will always have other mentors around you, people you can ask for help when you get stuck.
 
+In the Mentored Core Sprint, we are using a really well-tested process, which we have refined and improved over many years.
+
+The key thing to remember is this: you don't need to fix the issue for the participants. Your job is to teach them how the issue queue works.
+
+Understanding the value of finding the solution is far more important than finding the solution itself.
+
 ## What to do at Drupalcon
 
 In the exhibition hall, there is a Mentors' Table. Go and say hello, it's a good place to hang out. We have stickers for you, and mentoring cards explaining all the different tasks on offer ...
@@ -55,6 +61,8 @@ In the exhibition hall, there is a Mentors' Table. Go and say hello, it's a good
 ![Drupal mentoring cards and badges](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/mentoring-cards.jpg)
 
 Keep an eye out on the BoFs board during the week. There are special meetings to prepare first-time mentors, plus a meeting to do issue triage to determine good Novice issues.
+
+Here's a clue: Novice does NOT mean trivial or easy. It means that the steps on the issue are well-defined, and actionable.
 
 ![valthebald's novice issues triage tweet](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/drupalcon-mentored-core-sprint/valthebald-tweet-novice-issues-triage.png)
 
