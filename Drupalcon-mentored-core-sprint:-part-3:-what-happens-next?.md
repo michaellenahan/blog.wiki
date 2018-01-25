@@ -48,6 +48,8 @@ After that, you will get regular emails with instructions on how to prepare for 
 
 Don't feel that you need to know the answers to everything in order to be a mentor. You will always have other mentors around you, people you can ask for help when you get stuck.
 
+![Cathy](https://farm5.staticflickr.com/4480/37438779431_b6221cbfd1_z_d.jpg)
+
 In the Mentored Core Sprint, we are using a really well-tested process, which we have refined and improved over many years.
 
 The key thing to remember is this: you don't need to fix the issue for the participants. Your job is to teach them how the issue queue works.
