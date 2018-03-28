@@ -57,13 +57,13 @@ $options['result-file'] = '/home/michael/backup/@DATABASE_@DATE.sql';
 $options['structure-tables']['common'] = array('cache', 'cache_*', 'history', 'search_*', 'sessions', 'watchdog');
 ```
 
-So, now we can run ```drush sql-dump --gzip --structure-tables-key=common``` from our drupal docroot directory, and we will have created for us a database backup file like this: ```~/backup/websitename_20180328_113306.sql.gz```
+So, now we can run ```drush sql-dump --gzip --structure-tables-key=common``` from our drupal docroot directory.
 
 Let's take a look at what the ```~/.drush/drushrc.php``` file is doing.
 
 ```
 $options['result-file'] = TRUE;
-$options['result-file'] = '/home/michael/backup/@DATABASE_@DATE.sql';
+$options['result-file'] = '/home/yourusername/backup/@DATABASE_@DATE.sql';
 ```
 
 These lines ensure that ```drush sql-dump``` will output, by default, to the file path and file name we have specified.
