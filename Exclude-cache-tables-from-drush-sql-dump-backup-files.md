@@ -47,7 +47,7 @@ Important: please remember to put ```<?php``` in the first line of the file.
  * location as 'pm-updatecode'.
  */
 $options['result-file'] = TRUE;
-$options['result-file'] = '/home/michael/backup/@DATABASE_@DATE.sql';
+$options['result-file'] = '/home/yourusername/backup/@DATABASE_@DATE.sql';
 
 /**
  * List of tables whose *data* is skipped by the 'sql-dump' and 'sql-sync'
