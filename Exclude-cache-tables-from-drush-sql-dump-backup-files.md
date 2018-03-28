@@ -1,4 +1,4 @@
-# Exclude cache tables from drush sql-dump backup files.
+This is a short tutorial on how to create drupal database dumps using drush, in such a way that the cache tables are not included in the database backup file.
 
 ## Prepare a drushrc.php file
 
