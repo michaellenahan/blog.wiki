@@ -1,0 +1,83 @@
+# Exclude cache tables from drush sql-dump backup files.
+
+## Prepare a drushrc.php file
+
+With drush, you can create a drushrc.php file, this helps you define default behaviour for drush (drushrc stands for drush runtime configuration).
+
+You can see examples of all the various options for drushrc here. This file is worth reading in its entirety.
+
+https://raw.githubusercontent.com/drush-ops/drush/8.x/examples/example.drushrc.php
+
+Using the knowledge gained from the ```example.drushrc.php``` file, I created my own ```drushrc.php``` file, and placed in the location ```~/.drush/drushrc.php```
+
+Important: please remember to put ```<?php``` in the first line of the file.
+
+### ~/.drush/drushrc.php
+
+```
+<?php
+/**
+ * @file
+ * Examples of valid statements for a Drush runtime config (drushrc) file.
+ *
+ * Use this file to cut down on typing out lengthy and repetitive command line
+ * options in the Drush commands you use and to avoid mistakes.
+ *
+ * Rename this file to drushrc.php and optionally copy it to one of the places
+ * listed below in order of precedence:
+ *
+ * 1.  Drupal site folder (e.g. sites/{default|example.com}/drushrc.php).
+ * 2.  Drupal /drush and sites/all/drush folders, or the /drush folder
+ *       in the directory above the Drupal root.
+ * 3.  In any location, as specified by the --config (-c) option.
+ * 4.  User's .drush folder (i.e. ~/.drush/drushrc.php).
+ * 5.  System wide configuration folder (e.g. /etc/drush/drushrc.php).
+ * 6.  Drush installation folder.
+ */
+
+/**
+ * Specify the filename and path where 'sql-dump' should store backups of
+ * database dumps.  The default is to dump to STDOUT, however if this option is
+ * set in a drushrc.php file, the default behaviour can be achieved by
+ * specifying a value of FALSE ("--result-file=0" on the command line).  Two
+ * substitution tokens are available: @DATABASE is replaced with the name of the
+ * database being dumped, and @DATE is replaced with the current time and date
+ * of the dump of the form: YYYYMMDD_HHMMSS.  A value of TRUE ("--result-file=1"
+ * on the command line) will cause 'sql-dump' to use the same temporary backup
+ * location as 'pm-updatecode'.
+ */
+$options['result-file'] = TRUE;
+$options['result-file'] = '/home/michael/backup/@DATABASE_@DATE.sql';
+
+/**
+ * List of tables whose *data* is skipped by the 'sql-dump' and 'sql-sync'
+ * commands when the "--structure-tables-key=common" option is provided.
+ * You may add specific tables to the existing array or add a new element.
+ */
+$options['structure-tables']['common'] = array('cache', 'cache_*', 'history', 'search_*', 'sessions', 'watchdog');
+```
+
+So, now we can run ```drush sql-dump --gzip --structure-tables-key=common``` from our drupal docroot directory.
+
+Let's take a look at what the ```~/.drush/drushrc.php``` file is doing.
+
+```
+$options['result-file'] = TRUE;
+$options['result-file'] = '/home/michael/backup/@DATABASE_@DATE.sql';
+```
+
+These lines ensure that ```drush sql-dump``` will output, by default, to the file path and file name we have specified.
+
+```
+$options['structure-tables']['common'] = array('cache', 'cache_*', 'history', 'search_*', 'sessions', 'watchdog');
+```
+
+This line is actually far more important - it ensures that, during the creation of the database dump, the specified tables are left empty.
+
+So, now we can call:
+
+```
+drush sql-dump --gzip --structure-tables-key=common
+```
+
+... and the resulting file will be a lot smaller than it would be if all the cache tables were included.
