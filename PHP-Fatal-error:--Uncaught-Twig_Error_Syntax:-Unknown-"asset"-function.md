@@ -8,7 +8,7 @@ The error was this:
 
 ```PHP Fatal error:  Uncaught Twig_Error_Syntax: Unknown "asset" function```
 
-For more context, see the Details section below.
+For more context, <a href="#details">see the Details section below</a>.
 
 The fix was to fix the version of ```gulp-inject``` at ```4.3.1``` in the theme's ```package.json```.
 
