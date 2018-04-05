@@ -1,1 +1,1 @@
-<a href="https://erdfisch.de/en/drupalcon-mentored-core-sprint-get-friday-feeling">This blog post was published here on the erdfisch blog<a>.
+https://erdfisch.de/en/drupalcon-mentored-core-sprint-get-friday-feeling
