@@ -189,5 +189,3 @@ index 1b6a316..6370f8a 100644
 ```
 
 So, all that's left now is to remove the ```"gulp": "gulp",``` line, which I only had for debugging purposes, and to commit the ```package.json``` file with the fixed version of ```gulp-inject```.
-
-I will try first committing with ```package.json``` and then with my locally-generated ```package-lock.json``` from my Ubuntu VM.
