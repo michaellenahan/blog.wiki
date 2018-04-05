@@ -1,3 +1,5 @@
+<a href="https://erdfisch.de/en/drupalcon-mentored-core-sprint-get-friday-feeling">This blog post was published here on the erdfisch blog<a>.
+
 This is the first in a series of blog posts on a subject I'm very passionate about. So much so, that it's hard to put down in words the way I feel about it. That subject is the Friday Mentored Core Sprint at Drupalcon.
 
 This is the first post a three-part blog post series:  
