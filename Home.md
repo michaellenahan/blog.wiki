@@ -2,8 +2,10 @@ Hello. I'm Michael. Welcome to my blog.
 
 Date |Title
 ---|---
-foo | bar
-baz| qux
-quux|quuz
+2018-04-05|PHP Fatal error: Uncaught Twig_Error_Syntax: Unknown "asset" function
+2018-03-28|Exclude cache tables from drush sql dump backup files
+2018-01-25|Drupalcon mentored core sprint - part 3 - what happens next?
+2018-01-05|Drupalcon mentored core sprint - part 2 - your experience as a sprinter
+2017-12-25|Drupalcon mentored core sprint - get that Friday feeling!
 
 The idea to use github as a blogging platform came originally from stickfigure: https://github.com/stickfigure/blog/wiki/GitHub%27s-wiki-makes-a-pretty-decent-blogging-platform
