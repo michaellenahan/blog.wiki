@@ -18,6 +18,10 @@ Some have asked why we have not committed the ```package-lock.json``` file into 
 
 Some have suggested as a possible way forward to <a href="https://code.facebook.com/posts/1840075619545360">use yarn as an alternative to npm</a>.
 
+### Credits
+
+Thank you to [Andre Baumeier](https://www.drupal.org/u/andre-b) for tracking down the root cause of this issue.
+
 ## Details
 
 During the compilation of the theme, I started getting this error, a week ago.
