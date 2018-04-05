@@ -12,6 +12,8 @@ For more context, see the Details section below.
 
 The fix was to fix the version of ```gulp-inject``` at ```4.3.1``` in the theme's ```package.json```.
 
+### Use of package-lock.json
+
 Some have asked why we have not committed the ```package-lock.json``` file into our repository. The reason for this is that the lock is operating-system dependent - <a href="https://github.com/npm/npm/issues/17722">committing the lock which was generated on one operating system may break the build on another OS</a>.
 
 Some have suggested as a possible way forward to <a href="https://code.facebook.com/posts/1840075619545360">use yarn as an alternative to npm</a>.
