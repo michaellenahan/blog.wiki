@@ -1,12 +1,20 @@
-# PHP Fatal error:  Uncaught Twig_Error_Syntax: Unknown "asset" function
-
 ## Summary
 
 This problem relates to a Drupal 8 website using a theme ```theme-food```, which in turn uses PatternLab.
 
 One of PatternLab's dependencies is <a href="https://github.com/klei/gulp-inject">gulp-inject</a>. <a href="https://github.com/klei/gulp-inject/commit/831d4b0">This commit</a> caused the compilation of our ```theme-food``` theme to fail.
 
+The error was this:
+
+```PHP Fatal error:  Uncaught Twig_Error_Syntax: Unknown "asset" function```
+
+For more context, see the Details section below.
+
 The fix was to fix the version of ```gulp-inject``` at ```4.3.1``` in the theme's ```package.json```.
+
+Some have asked why we have not committed the ```package-lock.json``` file into our repository. The reason for this is that the lock is operating-system dependent - committing the lock which was generated on one operating system may break the build on another OS.
+
+A possible way forward is to <a href="https://code.facebook.com/posts/1840075619545360">use yarn as an alternative to npm</a>.
 
 ## Details
 
