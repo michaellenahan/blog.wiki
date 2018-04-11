@@ -1,6 +1,6 @@
 ### Some context
 
-Hi, I'm [Michael](https://www.drupal.org/u/michaellenahan), a developer working on [daskochrezept.de](https://www.daskochrezept.de), a website showcasing delicious recipes. The site is based on [thunder](https://thunder.org), a platform for professional publishing.
+Hi, I'm [Michael](https://www.drupal.org/u/michaellenahan), a Drupal developer working on [daskochrezept.de](https://www.daskochrezept.de), a website showcasing delicious recipes. The site is based on [thunder](https://thunder.org), a platform for professional publishing.
 
 
 ### The requirement
