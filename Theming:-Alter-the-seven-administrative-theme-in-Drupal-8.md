@@ -1,1 +1,1 @@
-(This blog post is still work in progress)
+![Node edit form with image below published block on right-hand-side](https://raw.githubusercontent.com/michaellenahan/blog/master/assets/theming-alter-the-seven-administrative-theme-in-Drupal-8/recipe-image-alternative-with-image-below-published-block.png)
