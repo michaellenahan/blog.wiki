@@ -11,7 +11,7 @@ In order to provide more context for our editors when they are on editing a Drup
 
 ### The code
 
-Here's the code:
+Here's the code.
 
 ```
 /**
@@ -39,3 +39,5 @@ function dkr_theme_form_node_form_alter(&$form, FormState $form_state) {
   }
 }
 ```
+
+I confess I feel I'm cheating a little here, by firstly extracting the markup from the rendered media entity, and then placing the markup in the form's render array. If you can find a better way, please let me know by opening an issue here: https://github.com/michaellenahan/blog/issues
