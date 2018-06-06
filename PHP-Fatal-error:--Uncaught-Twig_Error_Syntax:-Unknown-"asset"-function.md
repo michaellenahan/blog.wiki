@@ -18,6 +18,8 @@ Some have asked why we have not committed the ```package-lock.json``` file into 
 
 Some have suggested as a possible way forward to <a href="https://code.facebook.com/posts/1840075619545360">use yarn as an alternative to npm</a>.
 
+Although, here is a blog post describing how a team moved <a href="https://mixmax.com/blog/to-yarn-and-back-again-npm">to yarn and back to npm again</a>.
+
 ### Credits
 
 Thank you to [Andre Baumeier](https://www.drupal.org/u/andre-b) for tracking down the root cause of this issue.
