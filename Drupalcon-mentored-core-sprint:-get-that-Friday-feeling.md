@@ -1,4 +1,4 @@
-This is the first in a series of blog posts on a subject I'm very passionate about. So much so, that it's hard to put down in words the way I feel about it. That subject is the Friday Mentored Core Sprint at Drupalcon (and, in September 2018, at Drupal Europe).
+This is the first in a series of blog posts on a subject I'm very passionate about. So much so, that it's hard to put down in words the way I feel about it. That subject is the Friday Mentored Core Sprint at Drupalcon (and, in September 2018, at [Drupal Europe](https://www.drupaleurope.org)).
 
 This is the first post a three-part blog post series:  
 You're currently reading part one  
