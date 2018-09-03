@@ -1,6 +1,6 @@
 Hello! You've arrived at part 2 of a series of 3 blog posts about the Mentored Core Sprint, which traditionally takes place every Friday at Drupalcon.
 
-If you haven't already, [please go back and read part 1](https://github.com/michaellenahan/blog/wiki/Drupalcon-mentored-core-sprint:-get-that-Friday-feeling!).
+If you haven't already, [please go back and read part 1](https://github.com/michaellenahan/blog/wiki/Drupalcon-mentored-core-sprint:-get-that-Friday-feeling).
 
 ![Drupalcon Mentored Core Sprint Room](https://farm5.staticflickr.com/4441/23586888788_77302bc2fb_z_d.jpg)
 
@@ -72,7 +72,7 @@ This is what Drupal is about. It's not about the code. It's about the people.
 Next time. Just come. As a sprinter or a mentor. EVERYONE is welcome, we mean that.
 
 This is a three-part blog post series:  
-[Part one is here](https://github.com/michaellenahan/blog/wiki/Drupalcon-mentored-core-sprint:-get-that-Friday-feeling!)  
+[Part one is here](https://github.com/michaellenahan/blog/wiki/Drupalcon-mentored-core-sprint:-get-that-Friday-feeling)  
 You've just finished reading part two,  
 [So now you can go and read part three](https://github.com/michaellenahan/blog/wiki/Drupalcon-mentored-core-sprint:-part-3:-what-happens-next%3F)
 
