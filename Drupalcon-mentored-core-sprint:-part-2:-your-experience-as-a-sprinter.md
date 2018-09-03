@@ -17,7 +17,7 @@ That's why the Drupal Community invented the Mentored Core Sprint. If you stay f
 All you need in order to take part in the first-time mentored sprint are two things:
 
 - Your self, a human who is interested in Drupal
-- Your laptop
+- Your laptop (ideally, one which you have admin rights for, so you can install software)
 
 To get productive, your laptop needs a local installation of Drupal. Don't have one yet? Well, it's your lucky day because you can your Windows or Mac laptop set up at the first-time setup workshop!
 
