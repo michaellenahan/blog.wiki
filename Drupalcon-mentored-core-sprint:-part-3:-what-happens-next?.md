@@ -1,7 +1,7 @@
 Hi there! This is the third and final part of a series of blog posts about the Drupal Mentored Core Sprint, which traditionally takes place every Friday at Drupalcon.
 
 If you want to read what came before, here you go:  
-[Part one is here](https://github.com/michaellenahan/blog/wiki/Drupalcon-mentored-core-sprint:-get-that-Friday-feeling!)  
+[Part one is here](https://github.com/michaellenahan/blog/wiki/Drupalcon-mentored-core-sprint:-get-that-Friday-feeling)  
 [Part two is here](https://github.com/michaellenahan/blog/wiki/Drupalcon-mentored-core-sprint:-part-2:-your-experience-as-a-sprinter)  
 
 In this blog post, I would like to show you a little of what happens behind the scenes at the Drupalcon Friday contribution sprint.
