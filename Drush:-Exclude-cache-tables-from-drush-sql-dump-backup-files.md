@@ -54,7 +54,7 @@ $options['result-file'] = '/home/yourusername/backup/@DATABASE_@DATE.sql';
  * commands when the "--structure-tables-key=common" option is provided.
  * You may add specific tables to the existing array or add a new element.
  */
-$options['structure-tables']['common'] = array('cache', 'cache_*', 'history', 'search_*', 'sessions', 'watchdog');
+$options['structure-tables']['common'] = array('cache', 'cache_*', 'history', 'sessions', 'watchdog');
 ```
 
 Copy the text above (replacing ```/home/yourusername/backup/``` with a directory that exists on your file system), and place it in ```~/.drush/drushrc.php```.
@@ -71,7 +71,7 @@ $options['result-file'] = '/home/yourusername/backup/@DATABASE_@DATE.sql';
 These lines ensure that ```drush sql-dump``` will output, by default, to the file path and file name we have specified.
 
 ```
-$options['structure-tables']['common'] = array('cache', 'cache_*', 'history', 'search_*', 'sessions', 'watchdog');
+$options['structure-tables']['common'] = array('cache', 'cache_*', 'history', 'sessions', 'watchdog');
 ```
 
 This line is actually far more important - it ensures that, during the creation of the database dump, the specified tables are left empty.
@@ -97,3 +97,12 @@ Or, in the backend, just keep the data of search_api_item. That table just conta
 ```
 
 The main reason I want to keep the ```search_api_item``` table in backup is so that when, after restoring the backup, I run ```drush sapi-s```, I still have the entries in that table relating to the entries on the apachesolr index.
+
+So, I changed this line:
+```
+$options['structure-tables']['common'] = array('cache', 'cache_*', 'history', 'search_*', 'sessions', 'watchdog');
+```
+... to this:
+```
+$options['structure-tables']['common'] = array('cache', 'cache_*', 'history', 'sessions', 'watchdog');
+```
