@@ -83,3 +83,17 @@ drush sql-dump --gzip --structure-tables-key=common
 ```
 
 ... and the resulting file will be a lot smaller than it would be if all the cache tables were included.
+
+**Update 2018-09-28**
+
+I changed the list of tables to be omitted from the backup: I have decided to **include** ```search_api_item``` and ```search_api_task``` in my backup now, after reading this:
+
+https://www.drupal.org/project/search_api/issues/2935646
+
+Specifically, this comment from [ Thomas Seidl (drunken monkey)](https://www.drupal.org/u/drunken-monkey)
+
+```
+Or, in the backend, just keep the data of search_api_item. That table just contains IDs plus a few numeric columns, so it's not that large.
+```
+
+The main reason I want to keep the ```search_api_item``` table in backup is so that when, after restoring the backup, I run ```drush sapi-s```, I still have the entries in that table relating to the entries on the apachesolr index.
