@@ -1,5 +1,9 @@
 This is a short tutorial on how to create drupal database dumps using drush, in such a way that the cache tables are not included in the database backup file.
 
+**Update 2019-03-26**
+Note that the ```drushrc.php``` file structure described below applies for **Drush 8**.
+For **Drush 9**, a the ```yml``` format is used for the equivalent ```drush.yml``` file, more details here: https://raw.githubusercontent.com/drush-ops/drush/master/examples/example.drush.yml
+
 ## Prepare a drushrc.php file
 
 With drush, you can create a drushrc.php file, this helps you define default behaviour for drush (drushrc stands for drush runtime configuration).
@@ -69,6 +73,8 @@ $options['result-file'] = '/home/yourusername/backup/@DATABASE_@DATE.sql';
 ```
 
 These lines ensure that ```drush sql-dump``` will output, by default, to the file path and file name we have specified.
+
+You may wish to add other tables to this list, for example any 'migrate_*' tables from a historical data migration.
 
 ```
 $options['structure-tables']['common'] = array('cache', 'cache_*', 'history', 'sessions', 'watchdog');
